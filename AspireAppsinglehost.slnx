@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AspireAppsinglehost.ApiService/AspireAppsinglehost.ApiService.csproj" />
+  <Project Path="AspireAppsinglehost.ServiceDefaults/AspireAppsinglehost.ServiceDefaults.csproj" />
+  <Project Path="AspireAppsinglehost.Web/AspireAppsinglehost.Web.csproj" />
+</Solution>
